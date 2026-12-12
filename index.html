@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PauseDock</title>
+<meta name="claude:search" content="Landing page for PauseDock, a Windows app that pauses distractions while an AI coding agent works and calls you back when it finishes or needs you. Visitors watch three short demo videos and can join a waitlist with their email. Dark product page with a hero video, mode cards, steps and a signup form.">
+<meta name="description" content="PauseDock watches your AI coding agent on Windows. When it finishes or needs you, it pauses the video you drifted to and brings your terminal back.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="PauseDock: know the moment your AI agent finishes">
+<meta property="og:description" content="PauseDock watches Claude Code, Codex, Gemini CLI, GitHub Copilot CLI, Grok Build and Antigravity on Windows. When your agent finishes or needs you, it pauses the video you drifted to and brings your terminal back.">
+<meta property="og:image" content="https://shahzodbek0571.github.io/pausedock/og.jpg">
+<meta property="og:url" content="https://shahzodbek0571.github.io/pausedock/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233B82F6'/%3E%3Crect x='20' y='17' width='8' height='30' rx='3' fill='white'/%3E%3Crect x='36' y='17' width='8' height='30' rx='3' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0E1014;--panel:#151922;--line:#232733;--ink:#F5F7FA;--muted:#9AA3B2;--body:#C5CBD6;--blue:#3B82F6;--green:#22C55E;--orange:#F59E0B;--grey:#6B7280}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4vw,44px)}
+p{margin:0}
+a{color:var(--blue)}
+video,img{max-width:100%;display:block}
+.btn{font:600 16px/1 Inter,system-ui,sans-serif;background:var(--blue);color:#fff;border:0;border-radius:12px;padding:0 22px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.btn:hover{background:#2F6FE0}
+:focus-visible{outline:3px solid #8FB8FF;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(14,16,20,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;min-height:64px;padding-inline:max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+.logo i{width:28px;height:28px;border-radius:8px;background:var(--blue);display:grid;place-items:center}
+.logo i::before{content:"";width:12px;height:13px;border-inline:4px solid #fff}
+nav .sp{flex:1}
+nav small{color:var(--muted);font-size:14px}
+nav .btn{min-height:40px;padding:0 16px;font-size:15px}
+@media(max-width:600px){nav small{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><i aria-hidden="true"></i>PauseDock</a>
+  <span class="sp"></span>
+  <small>For Windows · beta coming soon</small>
+  <a class="btn" href="#join">Join the waitlist</a>
+</div></nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5vw,52px)}
+.hero .lead{color:var(--body);font-size:18px;margin-top:20px;max-width:34em}
+.sign{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.sign input,.sign select{font:16px Inter,system-ui,sans-serif;background:#0B0D11;color:var(--ink);border:1px solid #333948;border-radius:12px;min-height:48px;padding:0 14px}
+.sign input[type=email]{flex:1 1 220px}
+.note{color:var(--muted);font-size:14px;margin-top:12px}
+.msg{font-size:15px;margin-top:12px;min-height:1.5em}
+.msg.ok{color:#86EFAC}.msg.err{color:#FCA5A5}.msg.info{color:#93C5FD}
+.screen{border-radius:16px;overflow:hidden;border:1px solid #2A3040;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 6px #12151C;background:#000}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>Know the moment your AI agent finishes.</h1>
+    <p class="lead">PauseDock sits at the bottom of your Windows screen and watches Claude Code, Codex, Gemini CLI, GitHub Copilot CLI, Grok Build and Antigravity. When your agent finishes or needs you, it pauses the video you drifted to and brings your terminal back.</p>
+    <form class="sign" id="f1" novalidate>
+      <label for="e1" hidden>Email</label>
+      <input id="e1" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+      <button class="btn" type="submit">Join the waitlist</button>
+    </form>
+    <p class="msg" id="m1" role="status"></p>
+    <p class="note">For Windows · Beta coming soon · One email when it opens, no spam</p>
+  </div>
+  <div class="screen"><video src="demo-a.mp4" poster="demo-a.jpg" autoplay muted loop playsinline aria-label="Demo: PauseDock pauses YouTube when the agent finishes"></video></div>
+</div></section>
+
+<style>
+.modes{background:var(--panel);border-block:1px solid var(--line)}
+.modes .intro{color:var(--body);margin-top:14px;max-width:44em}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
+.card video{border-radius:12px;border:1px solid #2A3040;background:#000;width:100%}
+.card h3{font-size:22px;margin-top:18px}
+.card p{color:var(--body);margin-top:8px}
+@media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band modes" id="modes"><div class="wrap">
+  <h2>Three ways to stay on track</h2>
+  <p class="intro">Each clip is a real recording on Windows 11 with Antigravity CLI as the agent. Press play to watch.</p>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:36px}
+.step{border-top:2px solid var(--line);padding-top:18px}
+.step:first-child{border-color:var(--blue)}
+.step h3{font-size:22px}
+.step p{color:var(--body);margin-top:8px}
+.dock{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:40px;padding:14px 18px;border-radius:18px;background:#0B0D11;border:1px solid #2A3040;width:fit-content;max-width:100%}
+.st{display:flex;align-items:center;gap:8px;font-size:15px;color:var(--body)}
+.st i{width:12px;height:12px;border-radius:50%}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="how"><div class="wrap">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><h3>Connect your agent</h3><p>One click in the tray adds PauseDock's hook to your agent. Disconnect removes it again.</p></div>
+    <div class="step"><h3>Pick a mode</h3><p>Agent · Free lets you browse while you wait. Agent · Strict asks you to stay. Locked keeps distractions shut.</p></div>
+    <div class="step"><h3>Get pulled back in time</h3><p>When the agent is done or asks a question, PauseDock pauses the video and one click brings your terminal to the front.</p></div>
+  </div>
+  <div class="dock" aria-label="The dot on the dock">
+    <span class="st"><i style="background:var(--grey)"></i>Idle</span>
+    <span class="st"><i style="background:var(--blue)"></i>Working · with a timer</span>
+    <span class="st"><i style="background:var(--green)"></i>Done</span>
+    <span class="st"><i style="background:var(--orange)"></i>Needs you</span>
+  </div>
+</div></section>
+
+<style>
+.priv{background:var(--panel);border-block:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
+.facts h3{font-size:20px}
+.facts p{color:var(--body);margin-top:8px}
+.agents{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.agents span{border:1px solid #333948;border-radius:999px;padding:8px 14px;font-size:15px;color:var(--ink);background:#0B0D11}
+@media(max-width:900px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band priv" id="private"><div class="wrap">
+  <h2>Private by design</h2>
+  <div class="facts">
+    <div><h3>Runs on your PC</h3><p>No account, no cloud, no telemetry. PauseDock makes no network calls.</p></div>
+    <div><h3>Your phone is the key</h3><p>A Locked session ends early only with a one-time code. Scan a sticker with your phone camera; there is no app to install.</p></div>
+    <div><h3>Only status, never your code</h3><p>PauseDock only needs to know whether your agent is working, finished or waiting for you.</p></div>
+  </div>
+  <div class="agents" aria-label="Supported agents">
+    <span>Claude Code</span><span>OpenAI Codex</span><span>Gemini CLI</span><span>GitHub Copilot CLI</span><span>Grok Build</span><span>Antigravity CLI</span>
+  </div>
+</div></section>
+
+<style>
+.faq{display:grid;gap:12px;margin-top:28px;max-width:860px}
+.faq details{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#11141A}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px}
+.faq details p{color:var(--body);margin-top:10px}
+</style>
+<section class="band" id="faq"><div class="wrap">
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Which computers does it run on?</summary><p>Windows for now.</p></details>
+    <details><summary>Does it work with my agent?</summary><p>PauseDock connects to Claude Code, OpenAI Codex, Gemini CLI, GitHub Copilot CLI, Grok Build and Antigravity CLI. Tell us on the waitlist which one you use most.</p></details>
+    <details><summary>What does Locked mode block?</summary><p>The apps and sites on your list, such as YouTube, games or chat apps. They are minimized right away until the lock ends or you type the code from your phone.</p></details>
+    <details><summary>When can I try it?</summary><p>Join the waitlist and we'll send one email when the beta opens.</p></details>
+  </div>
+</div></section>
+
+<style>
+.join{background:linear-gradient(180deg,#12213D,#0E1014)}
+.join .wrap{max-width:760px;text-align:center}
+.join p.l{color:var(--body);margin-top:14px}
+.join .sign{justify-content:center}
+.join .sign select{flex:1 1 220px}
+.join .note{max-width:36em;margin-inline:auto}
+</style>
+<section class="band join" id="join"><div class="wrap">
+  <h2>Get early access</h2>
+  <p class="l">Leave your email and we'll tell you when the Windows beta opens.</p>
+  <form class="sign" id="f2" novalidate>
+    <label for="e2" hidden>Email</label>
+    <input id="e2" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+    <label for="a2" hidden>Agent you use most</label>
+    <select id="a2" name="agent">
+      <option value="">Agent you use most (optional)</option>
+      <option>Claude Code</option><option>OpenAI Codex</option><option>Gemini CLI</option>
+      <option>GitHub Copilot CLI</option><option>Grok Build</option><option>Antigravity CLI</option><option>Other</option>
+    </select>
+    <button class="btn" type="submit">Join the waitlist</button>
+  </form>
+  <p class="msg" id="m2" role="status"></p>
+  <p class="note">We keep your email and the agent you picked only to tell you about PauseDock. We don't sell or share them. <a id="rm" href="#">Remove my email</a></p>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <span>© 2026 PauseDock</span>
+  <span>Demo videos show Big Buck Bunny, © Blender Foundation, CC BY 3.0</span>
+</div></footer>
+
+<script>
+{
+  // Waitlist: answers go to the "PauseDock waitlist" Google Form.
+  const G = "https://docs.google.com/forms/d/e/1FAIpQLScTeqBVhjbFVBz80JJ_Gv342iaZIx9Pp9s54kB_LZrUWWacqA/";
+  const CFG = {
+    form: G + "formResponse",
+    email: "entry.170520365",
+    request: "entry.993212391",
+    agent: "entry.175723692",
+    remove: G + "viewform?usp=pp_url&entry.993212391=Remove+my+email",
+    live: ["github.io", "pausedock.com"]
+  };
+  const isLive = CFG.live.some(h => location.hostname === h || location.hostname.endsWith("." + h));
+
+  const modes = [
+    { t: "Agent · Free", d: "Watch while your agent works. When it's done, the video pauses and one click takes you back.", v: "demo-a" },
+    { t: "Agent · Strict", d: "Open a distraction while your agent works and get a calm breathing pause instead.", v: "demo-a2" },
+    { t: "Locked", d: "Lock distracting apps and sites for 25, 50 or 90 minutes. Only the code from your phone ends it early.", v: "demo-b" }
+  ];
+  document.getElementById("cards").innerHTML = modes.map(m =>
+    `<article class="card"><video src="${m.v}.mp4" poster="${m.v}.jpg" controls muted playsinline preload="none"></video>` +
+    `<h3>${m.t}</h3><p>${m.d}</p></article>`).join("");
+
+  document.getElementById("rm").href = CFG.remove;
+
+  const ok = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  function wire(fid, eid, mid, aid) {
+    const f = document.getElementById(fid), e = document.getElementById(eid), m = document.getElementById(mid);
+    f.addEventListener("submit", async ev => {
+      ev.preventDefault();
+      const email = e.value.trim();
+      if (!ok(email)) { m.className = "msg err"; m.textContent = "Please enter a valid email address."; e.focus(); return; }
+      if (!isLive) { m.className = "msg info"; m.textContent = "Preview only: this copy doesn't send anything. The live site does."; return; }
+      const body = new URLSearchParams();
+      body.append(CFG.email, email);
+      body.append(CFG.request, "Join the waitlist");
+      const a = aid && document.getElementById(aid);
+      if (a && a.value && CFG.agent) body.append(CFG.agent, a.value);
+      const btn = f.querySelector("button");
+      btn.disabled = true;
+      try {
+        await fetch(CFG.form, { method: "POST", mode: "no-cors", body });
+        m.className = "msg ok"; m.textContent = "You're on the list. We'll email you when the beta opens.";
+        f.reset();
+      } catch (err) {
+        m.className = "msg err"; m.textContent = "That didn't go through. Please check your connection and try again.";
+      } finally { btn.disabled = false; }
+    });
+  }
+  wire("f1", "e1", "m1");
+  wire("f2", "e2", "m2", "a2");
+}
+</script>
+</body>
+</html>
