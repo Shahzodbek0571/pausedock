@@ -3,19 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PauseDock</title>
-<meta name="claude:search" content="Landing page for PauseDock, a Windows app that pauses distractions while an AI coding agent works and calls you back when it finishes or needs you. Visitors watch three short demo videos and can join a waitlist with their email. Dark product page with a hero video, mode cards, steps and a signup form.">
-<meta name="description" content="PauseDock watches your AI coding agent on Windows. When it finishes or needs you, it pauses the video you drifted to and brings your terminal back.">
+<title>PauseDock for Windows | Pause YouTube when your AI agent needs you</title>
+<link rel="canonical" href="https://pausedock.com/">
+<meta name="description" content="PauseDock pauses YouTube when Claude Code or Codex finishes a task or needs input. One click brings you back to your terminal on Windows.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="PauseDock: know the moment your AI agent finishes">
-<meta property="og:description" content="PauseDock watches Claude Code, Codex, Gemini CLI, GitHub Copilot CLI, Grok Build and Antigravity on Windows. When your agent finishes or needs you, it pauses the video you drifted to and brings your terminal back.">
+<meta property="og:title" content="PauseDock for Windows · YouTube pauses when your coding agent needs you">
+<meta property="og:description" content="PauseDock pauses YouTube when Claude Code or Codex finishes a task or needs input. One click brings you back to your terminal on Windows.">
 <meta property="og:image" content="https://pausedock.com/og.jpg">
 <meta property="og:url" content="https://pausedock.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233B82F6'/%3E%3Crect x='20' y='17' width='8' height='30' rx='3' fill='white'/%3E%3Crect x='36' y='17' width='8' height='30' rx='3' fill='white'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#0E1014;--panel:#151922;--line:#232733;--ink:#F5F7FA;--muted:#9AA3B2;--body:#C5CBD6;--blue:#3B82F6;--green:#22C55E;--orange:#F59E0B;--grey:#6B7280}
 *{box-sizing:border-box;min-width:0}
@@ -33,7 +30,16 @@ video,img{max-width:100%;display:block}
 :focus-visible{outline:3px solid #8FB8FF;outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
-</head>
+<style>
+:root{--blue:#2563d7;--muted:#adb6c6}
+a{color:#91bcff} .price-line{margin-top:22px;color:var(--body);font-size:15px}
+.price-line strong,.offer strong{color:var(--ink)} .offer{display:grid;gap:32px;grid-template-columns:1.65fr 1fr;align-items:center}
+.offer p{color:var(--body);margin-top:12px;max-width:49ch}.offer .amount{margin:0}.amount strong{font-size:42px;line-height:1;letter-spacing:-.04em}
+.offer .btn{margin-top:18px} #faq{border-top:1px solid var(--line)}.msg:empty{display:none}
+.links{display:flex;gap:18px;flex-wrap:wrap}.screen video{width:100%}
+@media(max-width:740px){.offer{grid-template-columns:1fr}.sign input,.sign button{width:100%}}
+@media(max-width:380px){nav .wrap{gap:6px}nav .btn{font-size:13px;padding:0 9px}.logo{font-size:17px}}
+</style></head>
 <body>
 
 <style>
@@ -50,8 +56,8 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 <nav><div class="wrap">
   <a class="logo" href="#top"><i aria-hidden="true"></i>PauseDock</a>
   <span class="sp"></span>
-  <small>For Windows · beta coming soon</small>
-  <a class="btn" href="#join">Join the waitlist</a>
+  <small>Windows beta</small>
+  <a class="btn" href="#join">Get a beta invite</a>
 </div></nav>
 
 <style>
@@ -69,17 +75,18 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 </style>
 <section class="band hero" id="top"><div class="wrap">
   <div>
-    <h1>Know the moment your AI agent finishes.</h1>
-    <p class="lead">PauseDock sits at the bottom of your Windows screen and watches Claude Code, Codex, Gemini CLI, GitHub Copilot CLI, Grok Build and Antigravity. When your agent finishes or needs you, it pauses the video you drifted to and brings your terminal back.</p>
+    <h1>YouTube pauses when your coding agent needs you.</h1>
+    <p class="lead">Watch while Claude Code or Codex works. When your agent finishes or asks a question, PauseDock pauses your video. One click brings you back to your terminal.</p>
+    <p class="price-line"><strong>7 days free</strong> · $19 once at launch · <a href="#pricing">Pricing</a></p>
     <form class="sign" id="f1" novalidate>
       <label for="e1" hidden>Email</label>
       <input id="e1" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
-      <button class="btn" type="submit">Join the waitlist</button>
+      <button class="btn" type="submit">Get a beta invite</button>
     </form>
     <p class="msg" id="m1" role="status"></p>
-    <p class="note">For Windows · Beta coming soon · One email when it opens, no spam</p>
+    <p class="note">Windows · One email when the beta opens · <a href="privacy.html">Privacy</a></p>
   </div>
-  <div class="screen"><video src="demo-a.mp4" poster="demo-a.jpg" autoplay muted loop playsinline aria-label="Demo: PauseDock pauses YouTube when the agent finishes"></video></div>
+  <div class="screen"><video controls src="demo-a.mp4" poster="demo-a.jpg" autoplay muted loop playsinline aria-label="Demo: PauseDock pauses YouTube when the agent finishes"></video></div>
 </div></section>
 
 <style>
@@ -112,7 +119,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
   <h2>How it works</h2>
   <div class="steps">
     <div class="step"><h3>Connect your agent</h3><p>One click in the tray adds PauseDock's hook to your agent. Disconnect removes it again.</p></div>
-    <div class="step"><h3>Pick a mode</h3><p>Agent · Free lets you browse while you wait. Agent · Strict asks you to stay. Locked keeps distractions shut.</p></div>
+    <div class="step"><h3>Pick a mode</h3><p>Agent · Auto Pause lets you browse while you wait. Agent · Strict asks you to stay. Locked keeps distractions shut.</p></div>
     <div class="step"><h3>Get pulled back in time</h3><p>When the agent is done or asks a question, PauseDock pauses the video and one click brings your terminal to the front.</p></div>
   </div>
   <div class="dock" aria-label="The dot on the dock">
@@ -135,9 +142,9 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 <section class="band priv" id="private"><div class="wrap">
   <h2>Private by design</h2>
   <div class="facts">
-    <div><h3>Runs on your PC</h3><p>No account, no cloud, no telemetry. PauseDock makes no network calls.</p></div>
+    <div><h3>Runs on your PC</h3><p>Your focus rules and agent activity stay on your PC. The trial works offline. Paid licenses will use Polar for activation and periodic checks.</p></div>
     <div><h3>Your phone is the key</h3><p>A Locked session ends early only with a one-time code. Scan a sticker with your phone camera; there is no app to install.</p></div>
-    <div><h3>Only status, never your code</h3><p>PauseDock only needs to know whether your agent is working, finished or waiting for you.</p></div>
+    <div><h3>Local agent events</h3><p>Your agent reports when it starts, finishes or needs input. Your code and prompts stay out of licensing requests.</p></div>
   </div>
   <div class="agents" aria-label="Supported agents">
     <span>Claude Code</span><span>OpenAI Codex</span><span>Gemini CLI</span><span>GitHub Copilot CLI</span><span>Grok Build</span><span>Antigravity CLI</span>
@@ -150,13 +157,17 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 .faq summary{cursor:pointer;font-weight:600;font-size:17px}
 .faq details p{color:var(--body);margin-top:10px}
 </style>
+<section class="band" id="pricing"><div class="wrap offer">
+  <div><h2>One purchase. No subscription.</h2><p>Try all three modes free for 7 days when the Windows beta opens. No card required. The trial ends automatically.</p></div>
+  <div><p class="amount"><strong>$19</strong> USD once</p><p>One person, up to 3 PCs. Taxes may apply. <a href="refund.html">7-day refunds</a>.</p><a class="btn" href="#join">Get a beta invite</a></div>
+</div></section>
 <section class="band" id="faq"><div class="wrap">
   <h2>Questions</h2>
   <div class="faq">
     <details><summary>Which computers does it run on?</summary><p>Windows for now.</p></details>
     <details><summary>Does it work with my agent?</summary><p>PauseDock connects to Claude Code, OpenAI Codex, Gemini CLI, GitHub Copilot CLI, Grok Build and Antigravity CLI. Tell us on the waitlist which one you use most.</p></details>
     <details><summary>What does Locked mode block?</summary><p>The apps and sites on your list, such as YouTube, games or chat apps. They are minimized right away until the lock ends or you type the code from your phone.</p></details>
-    <details><summary>When can I try it?</summary><p>Join the waitlist and we'll send one email when the beta opens.</p></details>
+    <details><summary>When can I try it?</summary><p>We are aiming for December 21, 2026. Join the list for one email when the Windows beta is ready.</p></details>
   </div>
 </div></section>
 
@@ -169,7 +180,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 .join .note{max-width:36em;margin-inline:auto}
 </style>
 <section class="band join" id="join"><div class="wrap">
-  <h2>Get early access</h2>
+  <h2>Try the Windows beta</h2>
   <p class="l">Leave your email and we'll tell you when the Windows beta opens.</p>
   <form class="sign" id="f2" novalidate>
     <label for="e2" hidden>Email</label>
@@ -180,10 +191,10 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
       <option>Claude Code</option><option>OpenAI Codex</option><option>Gemini CLI</option>
       <option>GitHub Copilot CLI</option><option>Grok Build</option><option>Antigravity CLI</option><option>Other</option>
     </select>
-    <button class="btn" type="submit">Join the waitlist</button>
+    <button class="btn" type="submit">Get a beta invite</button>
   </form>
   <p class="msg" id="m2" role="status"></p>
-  <p class="note">We keep your email and the agent you picked only to tell you about PauseDock. We don't sell or share them. <a id="rm" href="#">Remove my email</a></p>
+  <p class="note">Google Forms collects your email and optional agent choice for one beta invitation. <a id="rm" href="#">Remove my email</a></p>
 </div></section>
 
 <style>
@@ -191,7 +202,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 </style>
 <footer class="band" style="padding-block:28px"><div class="wrap">
-  <span>© 2026 PauseDock</span>
+  <span>© 2026 PauseDock</span><span class="links"><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="refund.html">Refunds</a><a href="mailto:support@pausedock.com">support@pausedock.com</a></span>
   <span>Demo videos show Big Buck Bunny, © Blender Foundation, CC BY 3.0</span>
 </div></footer>
 
@@ -205,12 +216,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
     request: "entry.993212391",
     agent: "entry.175723692",
     remove: G + "viewform?usp=pp_url&entry.993212391=Remove+my+email",
-    live: ["github.io", "pausedock.com"]
+    live: ["shahzodbek0571.github.io", "pausedock.com"]
   };
   const isLive = CFG.live.some(h => location.hostname === h || location.hostname.endsWith("." + h));
 
   const modes = [
-    { t: "Agent · Free", d: "Watch while your agent works. When it's done, the video pauses and one click takes you back.", v: "demo-a" },
+    { t: "Agent · Auto Pause", d: "Watch while your agent works. When it's done, the video pauses and one click takes you back.", v: "demo-a" },
     { t: "Agent · Strict", d: "Open a distraction while your agent works and get a calm breathing pause instead.", v: "demo-a2" },
     { t: "Locked", d: "Lock distracting apps and sites for 25, 50 or 90 minutes. Only the code from your phone ends it early.", v: "demo-b" }
   ];
@@ -237,7 +248,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-betw
       btn.disabled = true;
       try {
         await fetch(CFG.form, { method: "POST", mode: "no-cors", body });
-        m.className = "msg ok"; m.textContent = "You're on the list. We'll email you when the beta opens.";
+        m.className = "msg ok"; m.textContent = "Your request was sent. Look for one email when the beta opens.";
         f.reset();
       } catch (err) {
         m.className = "msg err"; m.textContent = "That didn't go through. Please check your connection and try again.";
